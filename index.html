@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <link rel="stylesheet" href="style.css">
+    <title>Zer0tech</title>
+</head>
+<body>
+
+  <nav>
+    <ul class="nav-list">
+      <li><a href="wardrobe.html">News</a></li>
+      <button id="login-btn">Log In</button>
+
+      <div id="input">
+        <input id="search">
+      </div>
+    </ul>
+    <a href="cart.html">Cart</a>
+  </nav>
+
+  <div id="login">
+    <form id="login-form">
+      <h2 id="auth-title">Log In</h2>
+      <p id="auth-error"></p>
+      <p id="auth-success"></p>
+      
+      <input type="text" id="username" placeholder="Username" required><br>
+      <input type="password" id="password" placeholder="Password" required><br>
+      <input type="password" id="confirm-password" placeholder="Confirm Password"><br>
+      
+      <button type="submit" id="auth-submit-btn">Log In</button>
+      <h3>or</h3>
+      <button type="button" id="auth-toggle-btn">Sign Up</button>
+    </form>
+  </div>
+   
+  <div id="ad-window">
+    <span id="close-ad">x</span>
+    <div class="ad-content">
+        <h3>DISCOUNT</h3>
+        <p>50% OFF</p>
+    </div>
+  </div>
+
+  <div id="sort-btns">
+    <button id="asc-sort">Price ascending</button>
+    <button id="desc-sort">Price descending</button>
+    <button id="name-az-sort">Name (A-Z)</button>
+    <button id="name-za-sort">Name (Z-A)</button>
+    <input id="min-value" placeholder="Min price">
+    <input id="max-value" placeholder="Max price">
+  </div>
+
+  <div id="cards"></div>
+
+  <div id="chart-controls" style="margin: 20px 0; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+    <label for="chart-type-select">Оберіть вид графічного об’єкта:</label>
+    <select id="chart-type-select">
+      <option value="pie">Pie chart</option>
+      <option value="bar">Hystogram</option>
+      <option value="line">Graph</option>
+    </select>
+  </div>
+
+  <div class="charts-wrapper">
+    <canvas id="analyticsCanvas" width="500" height="400"></canvas>
+  </div>
+
+  <div>
+    <input type="text" id="new-name" placeholder="new item name">
+    <input type="text" id="new-type" placeholder="new item type">
+    <input type="text" id="new-system" placeholder="new item system">
+    <input type="number" id="new-price" placeholder="new item price">
+    <button id="add-item">Add Item</button>
+  </div>
+
+</body>
+
+  <script src="scripts/storeFilter.js"></script>
+  <script src="scripts/scrollToTop.js"></script>
+  <script src="scripts/modalLogin.js"></script>
+  <script src="scripts/newsSorter.js"></script>
+  <script src="scripts/adOnScroll.js"></script>
+
+</html>

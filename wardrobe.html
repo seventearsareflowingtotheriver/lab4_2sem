@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <link rel = "stylesheet" href = "style.css">
+   
+    <title>Zer0tech | News</title>
+</head>
+
+<nav>
+  <ul class = "nav-list">
+    <li><a href = "index.html">STORE</a></li>
+      <button id = "login-btn">Log In</button>
+  </ul>
+  <a href="cart.html">Cart</a>
+</nav>
+
+<body>
+
+  <div id="login">
+    <form id="login-form">
+      <h2 id="auth-title">Log In</h2>
+      <p id="auth-error"></p>
+      <p id="auth-success"></p>
+      
+      <input type="text" id="username" placeholder="Username" required><br>
+      <input type="password" id="password" placeholder="Password" required><br>
+      <input type="password" id="confirm-password" placeholder="Confirm Password"><br>
+      
+      <button type="submit" id="auth-submit-btn">Log In</button>
+      <h3>or</h3>
+      <button type="button" id="auth-toggle-btn">Sign Up</button>
+    </form>
+  </div>
+
+  <div id = "cards"></div>
+
+  <button id = "more-btn">More</button>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+
+        <h2 id="modal-title"></h2>
+        <p id="modal-status"></p>
+        <p id="modal-date"></p>
+        <p id="modal-time"></p>
+        <p id="modal-description"></p>
+    </div>
+  </div>
+
+</body>
+
+  <script src = "scripts/newsSorter.js"></script>
+  <script src = "scripts/scrollToTop.js"></script>
+  <script src = "scripts/modalLogin.js"></script>
+
+</html>
